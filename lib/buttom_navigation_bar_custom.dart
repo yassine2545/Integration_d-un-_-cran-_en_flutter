@@ -6,7 +6,7 @@ class ButtomNavigationBarCustom extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      height: 50,
+      height: 70,
       width: double.maxFinite,
       decoration: BoxDecoration(
         color: const Color.fromARGB(255, 255, 255, 255),
@@ -48,7 +48,7 @@ class ButtomNavigationBarCustom extends StatelessWidget {
         onTap: onTap,
         child: Column(
           children: [
-            Icon(icon, size: 25, color: Colors.black),
+            Icon(icon, size: 30, color: Colors.black),
             Text(title),
           ],
         ),
